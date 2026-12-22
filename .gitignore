@@ -1,0 +1,104 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+dist-portable/
+dist-electron/
+release-assets/
+seed-build/
+build/
+out/
+*.exe
+
+# Local data and databases
+*.db
+*.sqlite
+data/
+cache/
+cards/
+# Downloaded card art (cache/images/<game>/). Scoped so it stops swallowing
+# public/images/, which holds shipped app assets like the card-back fallback.
+images/
+!public/images/
+!public/images/**
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.development
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Config overrides (keep the default)
+config.local.json
+config.override.json
+
+# Portable Node.js (from build)
+node-portable/
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Keep default config
+!config.json
+# Entre Turnos local data and bundles
+/studio-data/
+/studio/test/.runs/
+/dist-studio/
+/runtime/
+
+# Publicación segura: datos locales y scripts históricos
+!package-lock.json
+**/auth.json
+**/CLAVE_OPERADOR.txt
+**/*.db-wal
+**/*.db-shm
+**/*.sqlite3
+**/*.bak
+**/*.pem
+**/*.key
+**/*.pfx
+**/*.p12
+.env.*
+!.env.example
+/studio/document-release.cjs
+/studio/prepare-version.cjs
+/studio/package-release.cjs

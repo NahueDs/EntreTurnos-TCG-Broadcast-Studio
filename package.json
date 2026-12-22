@@ -1,0 +1,125 @@
+{
+  "name": "cardcast",
+  "version": "2.2.0",
+  "description": "Streaming overlay tool for TCG content creators",
+  "main": "electron-main.js",
+  "scripts": {
+    "start": "node --use-system-ca studio/server.js",
+    "dev": "nodemon server.js",
+    "electron": "electron .",
+    "dist": "electron-builder --win --publish never",
+    "dist:dir": "electron-builder --win --dir --publish never",
+    "rebuild-node": "npm rebuild better-sqlite3",
+    "build": "node scripts/build-portable.js",
+    "build-portable": "node scripts/build-portable.js",
+    "build-seed": "node scripts/build-seed-db.js",
+    "test": "node scripts/test-setup.js",
+    "setup": "npm install && node scripts/test-setup.js",
+    "clean": "rimraf node_modules dist dist-electron data/*.db cache/*",
+    "reinstall": "npm run clean && npm install && npm run test",
+    "build-css": "tailwindcss -i ./public/css/input.css -o ./public/css/style.css --watch",
+    "build-css-prod": "tailwindcss -i ./public/css/input.css -o ./public/css/style.css --minify",
+    "start:cardcast": "node server.js",
+    "start:lan": "node --use-system-ca studio/server.js --lan",
+    "test:studio": "node --test studio/test/*.test.js",
+    "test:ui": "node studio/test/browser.cjs",
+    "prepare:assets": "node --use-system-ca studio/prepare-resources.js",
+    "build:studio": "node studio/package.js",
+    "test:operator": "node studio/test/operator-browser.cjs"
+  },
+  "keywords": [
+    "tcg",
+    "streaming",
+    "overlay",
+    "obs",
+    "pokemon",
+    "magic",
+    "yugioh",
+    "lorcana",
+    "onepiece",
+    "digimon",
+    "gundam"
+  ],
+  "author": "",
+  "license": "GPL-3.0",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "better-sqlite3": "^12.11.1",
+    "cheerio": "^1.0.0-rc.12",
+    "csv-parser": "^3.2.0",
+    "electron-updater": "^6.8.9",
+    "express": "^4.18.2",
+    "socket.io": "^4.6.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "daisyui": "^4.12.10",
+    "electron": "^32.2.7",
+    "electron-builder": "^24.13.3",
+    "nodemon": "^3.0.2",
+    "playwright": "^1.61.1",
+    "postcss": "^8.5.6",
+    "rimraf": "^5.0.5",
+    "tailwindcss": "^3.4.1"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "build": {
+    "appId": "com.yzrobo.cardcast",
+    "productName": "CardCast",
+    "asar": false,
+    "files": [
+      "**/*",
+      "!dist-portable/**",
+      "!dist-electron/**",
+      "!seed-build/**",
+      "!release-assets/**",
+      "!data/**",
+      "!cache/**",
+      "!scripts/**",
+      "!*.md",
+      "!.env*",
+      "!config.local.json",
+      "!**/*.map"
+    ],
+    "extraResources": [
+      {
+        "from": "release-assets/cardcast-seed.db",
+        "to": "cardcast-seed.db"
+      }
+    ],
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "yzRobo",
+        "repo": "CardCast"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico",
+      "artifactName": "CardCast-Setup-${version}.exe"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "CardCast",
+      "installerIcon": "assets/icon.ico",
+      "uninstallerIcon": "assets/icon.ico",
+      "installerHeaderIcon": "assets/icon.ico"
+    },
+    "directories": {
+      "output": "dist-electron"
+    }
+  }
+}

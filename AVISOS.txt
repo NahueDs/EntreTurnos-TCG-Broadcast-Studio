@@ -1,0 +1,7 @@
+Entre Turnos TCG Broadcast Studio
+Adaptación de CardCast — yzRobo
+Commit original: 25e93783a89630a63fda0067b861b5613a8d6255
+Código distribuido bajo GPL-3.0. Código fuente incluido en studio y vistas.
+Datos TCGdex: MIT, consultar LICENCIA-TCGDEX.txt.
+Pokémon y las ilustraciones pertenecen a sus respectivos titulares. Proyecto no oficial.
+Node.js y dependencias conservan sus propias licencias en runtime y node_modules.

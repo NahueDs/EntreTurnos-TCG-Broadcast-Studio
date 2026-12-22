@@ -1,0 +1,426 @@
+/* public/css/input.css - CardCast premium theme (refined indigo -> violet brand).
+   Polish comes from MATERIAL + DEPTH: layered surfaces with gradients and inset
+   highlights, sunken inputs vs raised buttons, refined borders, soft layered
+   shadows, and tasteful accent glow - not flat dark rectangles. One accent, used
+   on primary actions + active state. No floating orbs, neon, rainbow, or 3D tilt. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   DESIGN TOKENS
+   ============================================================ */
+:root {
+  --cc-border: rgba(255, 255, 255, 0.08);
+  --cc-border-strong: rgba(255, 255, 255, 0.15);
+  --cc-accent: #818cf8;
+  --cc-accent-2: #a855f7;
+  --cc-text: #eef2f9;
+  --cc-text-muted: rgba(238, 242, 249, 0.58);
+  --cc-text-faint: rgba(238, 242, 249, 0.40);
+
+  /* Surfaces */
+  --cc-panel: linear-gradient(180deg, #1a2234 0%, #141a28 100%);
+  --cc-panel-raised: linear-gradient(180deg, #1f2740 0%, #19203200 100%), #1a2133;
+  --cc-sunken: rgba(0, 0, 0, 0.24);
+
+  /* Effects */
+  --cc-inset-hi: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --cc-shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4), 0 20px 46px -22px rgba(0, 0, 0, 0.85);
+  --cc-shadow-pop: 0 2px 6px rgba(0, 0, 0, 0.35), 0 12px 28px -10px rgba(0, 0, 0, 0.6);
+  --cc-ring: 0 0 0 3px rgba(129, 140, 248, 0.2);
+  --cc-accent-grad: linear-gradient(135deg, #6366f1 0%, #8b5cf6 55%, #a855f7 100%);
+}
+
+/* ============================================================
+   BASE TYPOGRAPHY
+   ============================================================ */
+@layer base {
+  html {
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    letter-spacing: -0.011em;
+    color: var(--cc-text);
+  }
+
+  h1, h2, h3, h4 { letter-spacing: -0.02em; }
+
+  .font-mono, code, kbd, pre {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+
+  ::selection { background: rgba(129, 140, 248, 0.34); color: #fff; }
+}
+
+/* ============================================================
+   COMPONENTS
+   ============================================================ */
+@layer components {
+  /* Brand wordmark - restrained indigo -> violet */
+  .gradient-text,
+  .gradient-text-cyan {
+    background: linear-gradient(120deg, #a5b4fc 0%, #d8b4fe 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Panels - material depth: gradient surface + inset highlight + layered shadow */
+  .glass-card {
+    background: var(--cc-panel);
+    border: 1px solid var(--cc-border);
+    box-shadow: var(--cc-inset-hi), var(--cc-shadow-card);
+    border-radius: 1rem;
+  }
+
+  /* Sidebar game tiles */
+  .game-item {
+    @apply flex flex-col gap-2.5 p-3 rounded-xl cursor-pointer;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.012));
+    border: 1px solid var(--cc-border);
+    box-shadow: var(--cc-inset-hi);
+    transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .game-item:hover {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+    border-color: var(--cc-border-strong);
+    transform: translateY(-1px);
+  }
+  .game-item.active {
+    border-color: rgba(129, 140, 248, 0.55);
+    background: linear-gradient(135deg, rgba(129, 140, 248, 0.18) 0%, rgba(168, 85, 247, 0.09) 100%);
+    box-shadow: var(--cc-inset-hi), 0 0 0 1px rgba(129, 140, 248, 0.25), 0 10px 26px -14px rgba(99, 102, 241, 0.7);
+  }
+
+  .game-icon {
+    @apply w-10 h-10 rounded-lg flex items-center justify-center font-bold text-white;
+    flex-shrink: 0;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 4px 10px -4px rgba(0, 0, 0, 0.6);
+  }
+
+  /* Soft / secondary button - raised neutral material, accent on hover */
+  .btn-soft {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.035)) !important;
+    border: 1px solid var(--cc-border) !important;
+    color: rgba(238, 242, 249, 0.82) !important;
+    box-shadow: var(--cc-inset-hi) !important;
+    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.12s ease !important;
+  }
+  .btn-soft:hover {
+    background: linear-gradient(180deg, rgba(129, 140, 248, 0.2), rgba(129, 140, 248, 0.09)) !important;
+    border-color: rgba(129, 140, 248, 0.5) !important;
+    color: #fff !important;
+    transform: translateY(-1px) !important;
+  }
+
+  /* Placeholder slot - polished material (replaces dashed wireframe) */
+  .slot {
+    @apply rounded-xl flex items-center justify-center;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.014));
+    border: 1px solid var(--cc-border);
+    box-shadow: var(--cc-inset-hi);
+    color: var(--cc-text-faint);
+    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .slot:hover {
+    border-color: rgba(129, 140, 248, 0.55);
+    background: linear-gradient(180deg, rgba(129, 140, 248, 0.12), rgba(129, 140, 248, 0.035));
+    box-shadow: var(--cc-inset-hi), 0 0 0 1px rgba(129, 140, 248, 0.2), 0 10px 26px -14px rgba(99, 102, 241, 0.55);
+    color: var(--cc-text-muted);
+  }
+
+  /* Section eyebrow label */
+  .section-label {
+    @apply text-[11px] uppercase font-semibold;
+    letter-spacing: 0.13em;
+    color: var(--cc-text-faint);
+  }
+
+  /* Subtle status pill */
+  .status-pill {
+    @apply inline-flex items-center gap-2 rounded-full text-xs font-medium px-3 py-1.5;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+    border: 1px solid var(--cc-border);
+    box-shadow: var(--cc-inset-hi);
+    color: var(--cc-text-muted);
+  }
+  .status-pill .status-indicator {
+    @apply w-2 h-2 rounded-full;
+    background-color: #f87171;
+    box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.16), 0 0 8px rgba(248, 113, 113, 0.45);
+  }
+  .status-pill.connected {
+    border-color: rgba(52, 211, 153, 0.35);
+    color: #a7f3d0;
+  }
+  .status-pill.connected .status-indicator {
+    background-color: #34d399;
+    box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.18), 0 0 8px rgba(52, 211, 153, 0.5);
+  }
+
+  /* Update download progress, under the header's Check for Updates button.
+     Hidden until the desktop shell reports a download in flight. */
+  .update-progress {
+    @apply w-full overflow-hidden rounded-full;
+    height: 3px;
+    margin-top: 2px;
+    background: rgba(255, 255, 255, 0.08);
+  }
+  .update-progress-fill {
+    @apply h-full rounded-full;
+    width: 0%;
+    background: linear-gradient(90deg, var(--cc-accent, #6366f1), #a855f7);
+    transition: width 0.25s ease;
+  }
+
+  /* De-flashed leftovers (kept for markup compatibility) */
+  .neon-glow, .neon-glow-sm { box-shadow: 0 0 0 1px rgba(129, 140, 248, 0.18); }
+  .text-glow { text-shadow: none; }
+
+  .badge-modern {
+    @apply px-2.5 py-1 rounded-md text-xs font-medium;
+    background: rgba(129, 140, 248, 0.14);
+    border: 1px solid rgba(129, 140, 248, 0.3);
+    color: #c7d2fe;
+  }
+
+  .animated-border { @apply rounded-xl; }
+  .animated-border::before { display: none; }
+
+  .btn-gradient {
+    @apply relative font-semibold text-white;
+    background: var(--cc-accent-grad);
+    border: none;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 2px 8px -2px rgba(99, 102, 241, 0.5);
+    transition: filter 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .btn-gradient:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 8px 22px -6px rgba(99, 102, 241, 0.65);
+  }
+  .btn-gradient::before { display: none; }
+
+  /* Hover lifts - subtle, no 3D rotation or colored ring */
+  .card-hover { @apply transition-all duration-200 ease-out; }
+  .card-hover:hover { transform: translateY(-3px); box-shadow: var(--cc-shadow-card); }
+
+  .card-result { @apply cursor-pointer transition-transform duration-150; }
+  .card-result:hover { transform: translateY(-3px); }
+  .card-result-3d { @apply relative transition-transform duration-150 cursor-pointer; }
+  .card-result-3d:hover { transform: translateY(-3px); }
+
+  .card-thumbnail {
+    @apply aspect-[63/88] rounded-lg overflow-hidden bg-base-300;
+    box-shadow: var(--cc-shadow-pop);
+  }
+
+  .shimmer { @apply relative overflow-hidden; }
+  .shimmer::after { content: none; }
+
+  .input-modern {
+    background: var(--cc-sunken);
+    border: 1px solid var(--cc-border);
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.32);
+    @apply rounded-lg px-4 py-3 transition-all duration-150;
+  }
+  .input-modern:focus { border-color: rgba(129, 140, 248, 0.6); box-shadow: var(--cc-ring), inset 0 1px 2px rgba(0, 0, 0, 0.32); outline: none; }
+
+  .toast-modern {
+    @apply fixed bottom-4 right-4 z-50 rounded-xl p-4 min-w-[300px];
+    background: var(--cc-panel);
+    border: 1px solid var(--cc-border-strong);
+    box-shadow: var(--cc-shadow-pop);
+    animation: slide-in 0.25s ease-out;
+  }
+
+  .pulse-active { @apply relative; }
+  .pulse-active::after { content: none; }
+}
+
+/* ============================================================
+   GAME TILE TEXT + SECTION HEADERS
+   ============================================================ */
+.game-item .game-title { @apply font-semibold text-sm; color: var(--cc-text); line-height: 1.2; }
+.game-item .game-subtitle { @apply text-xs; color: var(--cc-text-muted); line-height: 1.2; margin-top: 2px; }
+
+.card-body h2 {
+  @apply text-[11px] uppercase font-semibold mb-3;
+  letter-spacing: 0.13em;
+  color: var(--cc-text-faint);
+  line-height: 1;
+}
+
+.card-body { @apply p-5; }
+
+/* Refined section dividers (used as headers on the match control pages) */
+.divider {
+  color: var(--cc-text-faint);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  font-weight: 600;
+  margin-top: 0.9rem;
+  margin-bottom: 0.55rem;
+  gap: 0.75rem;
+}
+.divider::before,
+.divider::after {
+  background-color: var(--cc-border) !important;
+  height: 1px !important;
+}
+
+#downloadButton, #updateButton { @apply w-full mb-2; }
+
+/* Game list layout */
+#gameList { @apply space-y-2; }
+#gameList .game-item { display: flex; align-items: center; justify-content: space-between; width: 100%; }
+#gameList .game-info { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 0; }
+#gameList .game-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1; }
+#gameList .game-text > span:first-child { font-weight: 600; font-size: 0.875rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#gameList .game-text > span:last-child { font-size: 0.75rem; color: var(--cc-text-muted); white-space: nowrap; }
+#gameList .game-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+
+/* ============================================================
+   AUTO-UPGRADE EXISTING ELEMENTS (material depth)
+   ============================================================ */
+.card:not(.no-upgrade) {
+  @apply transition-all duration-150;
+  background: var(--cc-panel);
+  border: 1px solid var(--cc-border);
+  box-shadow: var(--cc-inset-hi), var(--cc-shadow-card);
+  border-radius: 1rem;
+}
+.card:not(.no-upgrade):hover { border-color: var(--cc-border-strong); }
+
+/* Primary action - the one place the full accent + glow lives */
+.btn-primary:not(.no-upgrade) {
+  background: var(--cc-accent-grad) !important;
+  border: none !important;
+  color: #fff !important;
+  font-weight: 600;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 2px 8px -2px rgba(99, 102, 241, 0.5) !important;
+  transition: filter 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease !important;
+}
+.btn-primary:not(.no-upgrade):hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 8px 22px -6px rgba(99, 102, 241, 0.65) !important;
+}
+
+.btn-secondary:not(.no-upgrade) {
+  background: linear-gradient(135deg, #8b5cf6 0%, #a855f7 100%) !important;
+  border: none !important;
+  color: #fff !important;
+  font-weight: 600;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 2px 8px -2px rgba(139, 92, 246, 0.5) !important;
+  transition: filter 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease !important;
+}
+.btn-secondary:not(.no-upgrade):hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 8px 22px -6px rgba(139, 92, 246, 0.6) !important;
+}
+
+/* Ghost buttons get a calm hover */
+.btn-ghost:not(.no-upgrade):hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* Inputs are sunken (inner shadow) - the counterpoint to raised buttons */
+input.input-bordered:not(.no-upgrade),
+select.select-bordered:not(.no-upgrade),
+textarea.textarea-bordered:not(.no-upgrade) {
+  background: var(--cc-sunken);
+  border: 1px solid var(--cc-border);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.3);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+input.input-bordered:not(.no-upgrade):focus,
+select.select-bordered:not(.no-upgrade):focus,
+textarea.textarea-bordered:not(.no-upgrade):focus {
+  border-color: rgba(129, 140, 248, 0.65);
+  box-shadow: var(--cc-ring), inset 0 1px 2px rgba(0, 0, 0, 0.3);
+  outline: none;
+}
+
+/* Native <select> popup options - force dark so they are readable everywhere */
+select,
+select option,
+select optgroup {
+  background-color: #1b2333;
+  color: #eef2f9;
+}
+select option:checked,
+select option:hover {
+  background-color: #2a3550;
+  color: #ffffff;
+}
+
+.navbar:not(.no-upgrade) {
+  @apply backdrop-blur-xl;
+  background: linear-gradient(180deg, rgba(20, 26, 40, 0.86) 0%, rgba(11, 15, 23, 0.8) 100%);
+  border-bottom: 1px solid var(--cc-border);
+  box-shadow: var(--cc-inset-hi);
+}
+
+/* ============================================================
+   BACKGROUND - static, layered brand depth (no floating orbs)
+   ============================================================ */
+.animated-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(1200px circle at 6% -14%, rgba(99, 102, 241, 0.13), transparent 44%),
+    radial-gradient(1000px circle at 102% -6%, rgba(168, 85, 247, 0.10), transparent 42%),
+    radial-gradient(900px circle at 50% 116%, rgba(56, 189, 248, 0.05), transparent 46%),
+    #0a0e16;
+}
+
+.orb { display: none !important; }
+
+/* ============================================================
+   MOTION - only subtle, purposeful keyframes
+   ============================================================ */
+@keyframes slide-in { from { transform: translateY(8px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+@keyframes scale-in { from { transform: scale(0.98); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+
+/* ============================================================
+   SCROLLBAR
+   ============================================================ */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(125, 135, 165, 0.28);
+  border-radius: 10px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover { background: rgba(129, 140, 248, 0.5); background-clip: padding-box; }
+* { scrollbar-width: thin; scrollbar-color: rgba(125, 135, 165, 0.28) transparent; }
+
+/* ============================================================
+   UTILITIES
+   ============================================================ */
+@layer utilities {
+  .text-glow { text-shadow: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  @media (min-width: 1536px) {
+    .container { max-width: 100%; }
+  }
+}

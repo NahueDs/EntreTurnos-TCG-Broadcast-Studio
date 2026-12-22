@@ -1,0 +1,491 @@
+{
+  "note": "Fuentes EN verificadas por carta. Classic Collection conserva número histórico impreso: localId es el índice de catálogo TCGdex. No sustituir por la impresión original sin sello del 30.º aniversario.",
+  "entries": {
+    "30th-c-001": {
+      "id": "30th-c-001",
+      "setId": "30th-c",
+      "localId": "001",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-4-charizard.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-002": {
+      "id": "30th-c-002",
+      "setId": "30th-c",
+      "localId": "002",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-5-delcatty.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-003": {
+      "id": "30th-c-003",
+      "setId": "30th-c",
+      "localId": "003",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-11-metagross-delta-delta-species.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-004": {
+      "id": "30th-c-004",
+      "setId": "30th-c",
+      "localId": "004",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-11-1-genesect-ex-team-plasma.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-005": {
+      "id": "30th-c-005",
+      "setId": "30th-c",
+      "localId": "005",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-18-misty.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-006": {
+      "id": "30th-c-006",
+      "setId": "30th-c",
+      "localId": "006",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-19-dark-tyranitar.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-007": {
+      "id": "30th-c-007",
+      "setId": "30th-c",
+      "localId": "007",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-25-sneasel.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-008": {
+      "id": "30th-c-008",
+      "setId": "30th-c",
+      "localId": "008",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-33-pikachu-zekrom-gx.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-009": {
+      "id": "30th-c-009",
+      "setId": "30th-c",
+      "localId": "009",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-41-greninja-break.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-010": {
+      "id": "30th-c-010",
+      "setId": "30th-c",
+      "localId": "010",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-43-uxie.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-011": {
+      "id": "30th-c-011",
+      "setId": "30th-c",
+      "localId": "011",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-47-crobat-g.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-012": {
+      "id": "30th-c-012",
+      "setId": "30th-c",
+      "localId": "012",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-050-raikou.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-013": {
+      "id": "30th-c-013",
+      "setId": "30th-c",
+      "localId": "013",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-57-buzzwole-gx.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-014": {
+      "id": "30th-c-014",
+      "setId": "30th-c",
+      "localId": "014",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-58-pikachu.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-015": {
+      "id": "30th-c-015",
+      "setId": "30th-c",
+      "localId": "015",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-69-erika-s-jigglypuff.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-016": {
+      "id": "30th-c-016",
+      "setId": "30th-c",
+      "localId": "016",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-85-rayquaza-ex.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-017": {
+      "id": "30th-c-017",
+      "setId": "30th-c",
+      "localId": "017",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-89-solgaleo-gx.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-018": {
+      "id": "30th-c-018",
+      "setId": "30th-c",
+      "localId": "018",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-94-gengar-prime.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-019": {
+      "id": "30th-c-019",
+      "setId": "30th-c",
+      "localId": "019",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-99-darkrai-cresselia-legend-top.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-020": {
+      "id": "30th-c-020",
+      "setId": "30th-c",
+      "localId": "020",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-100-darkrai-cresselia-legend-bottom.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-021": {
+      "id": "30th-c-021",
+      "setId": "30th-c",
+      "localId": "021",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-101-n.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-022": {
+      "id": "30th-c-022",
+      "setId": "30th-c",
+      "localId": "022",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-106-palkia-lv-x.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-023": {
+      "id": "30th-c-023",
+      "setId": "30th-c",
+      "localId": "023",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-106-1-m-gardevoir-ex.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-024": {
+      "id": "30th-c-024",
+      "setId": "30th-c",
+      "localId": "024",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-106-2-shining-celebi.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-025": {
+      "id": "30th-c-025",
+      "setId": "30th-c",
+      "localId": "025",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-108-scizor-ex.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-026": {
+      "id": "30th-c-026",
+      "setId": "30th-c",
+      "localId": "026",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-114-mew-vmax.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-027": {
+      "id": "30th-c-027",
+      "setId": "30th-c",
+      "localId": "027",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-123-arceus-vstar.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-028": {
+      "id": "30th-c-028",
+      "setId": "30th-c",
+      "localId": "028",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-138-zacian-v.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-029": {
+      "id": "30th-c-029",
+      "setId": "30th-c",
+      "localId": "029",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-149-lugia.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-c-030": {
+      "id": "30th-c-030",
+      "setId": "30th-c",
+      "localId": "030",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-cc-en-203-magikarp.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: galería inglesa 30th Classic Collection"
+    },
+    "30th-R": {
+      "id": "30th-R",
+      "setId": "30th",
+      "localId": "R",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-en-r-mew-red.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: Mew RGB"
+    },
+    "30th-G": {
+      "id": "30th-G",
+      "setId": "30th",
+      "localId": "G",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-en-g-mew-green.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: Mew RGB"
+    },
+    "30th-B": {
+      "id": "30th-B",
+      "setId": "30th",
+      "localId": "B",
+      "url": "https://cdn.shopify.com/s/files/1/1542/8615/files/30th-en-b-mew-blue.webp",
+      "language": "en",
+      "page": "https://www.gdgames.com.au/blogs/news/30th-celebration-english-card-list",
+      "source": "GD Games: Mew RGB"
+    },
+    "sve-009": {
+      "id": "sve-009",
+      "setId": "sve",
+      "localId": "009",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/009.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "sve-010": {
+      "id": "sve-010",
+      "setId": "sve",
+      "localId": "010",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/010.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "sve-011": {
+      "id": "sve-011",
+      "setId": "sve",
+      "localId": "011",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/011.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "sve-012": {
+      "id": "sve-012",
+      "setId": "sve",
+      "localId": "012",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/012.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "sve-013": {
+      "id": "sve-013",
+      "setId": "sve",
+      "localId": "013",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/013.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "sve-014": {
+      "id": "sve-014",
+      "setId": "sve",
+      "localId": "014",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/014.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "sve-015": {
+      "id": "sve-015",
+      "setId": "sve",
+      "localId": "015",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/015.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "sve-016": {
+      "id": "sve-016",
+      "setId": "sve",
+      "localId": "016",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/016.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "sve-017": {
+      "id": "sve-017",
+      "setId": "sve",
+      "localId": "017",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/017.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "sve-018": {
+      "id": "sve-018",
+      "setId": "sve",
+      "localId": "018",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/018.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "sve-019": {
+      "id": "sve-019",
+      "setId": "sve",
+      "localId": "019",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/019.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "sve-020": {
+      "id": "sve-020",
+      "setId": "sve",
+      "localId": "020",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/020.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "sve-021": {
+      "id": "sve-021",
+      "setId": "sve",
+      "localId": "021",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/021.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "sve-022": {
+      "id": "sve-022",
+      "setId": "sve",
+      "localId": "022",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/022.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "sve-023": {
+      "id": "sve-023",
+      "setId": "sve",
+      "localId": "023",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/023.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "sve-024": {
+      "id": "sve-024",
+      "setId": "sve",
+      "localId": "024",
+      "url": "https://sidequestlive.co/card-galleries/scans/sve/024.webp",
+      "language": "en",
+      "page": "https://sidequestlive.co/card-galleries/sve/",
+      "source": "Side Quest Live: galería inglesa SVE"
+    },
+    "mep-032": {
+      "id": "mep-032",
+      "setId": "mep",
+      "localId": "032",
+      "url": "https://images.dexli.st/m/limitless/tpci/MEP/MEP_032_R_EN_LG.png",
+      "language": "en",
+      "page": "https://dexli.st/cards/en/mep-032",
+      "source": "dexli: impresión inglesa identificada"
+    },
+    "mep-079": {
+      "id": "mep-079",
+      "setId": "mep",
+      "localId": "079",
+      "url": "https://images.dexli.st/m/limitless/tpci/MEP/MEP_079_R_EN_LG.png",
+      "language": "en",
+      "page": "https://dexli.st/cards/en/mep-079",
+      "source": "dexli: impresión inglesa identificada"
+    },
+    "mep-115": {
+      "id": "mep-115",
+      "setId": "mep",
+      "localId": "115",
+      "url": "https://images.dexli.st/m/limitless/tpci/MEP/MEP_115_R_EN_LG.png",
+      "language": "en",
+      "page": "https://dexli.st/cards/en/mep-115",
+      "source": "dexli: impresión inglesa identificada"
+    },
+    "mep-116": {
+      "id": "mep-116",
+      "setId": "mep",
+      "localId": "116",
+      "url": "https://images.dexli.st/m/limitless/tpci/MEP/MEP_116_R_EN_LG.png",
+      "language": "en",
+      "page": "https://dexli.st/cards/en/mep-116",
+      "source": "dexli: impresión inglesa identificada"
+    },
+    "mep-117": {
+      "id": "mep-117",
+      "setId": "mep",
+      "localId": "117",
+      "url": "https://images.dexli.st/en/mep-117-825cd60158/high.webp",
+      "language": "en",
+      "page": "https://dexli.st/cards/en/mep-117",
+      "source": "dexli: impresión inglesa identificada"
+    }
+  }
+}

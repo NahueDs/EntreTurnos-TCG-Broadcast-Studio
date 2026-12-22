@@ -1,0 +1,2 @@
+const path=require('path');const {Store}=require('./store');const {downloadImages,completeReprints}=require('./resources');
+(async()=>{const store=new Store(path.join(__dirname,'../studio-data'));await store.backup();console.log('Efectos:',completeReprints(store));const job={startedAt:new Date().toISOString()};await downloadImages(store,job);console.log(JSON.stringify(job));store.close()})().catch(e=>{console.error(e);process.exitCode=1});
